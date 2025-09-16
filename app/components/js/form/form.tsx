@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import styles from "./form.module.scss";
-import sendMail from "../sendMail";
+
 import { EMAIL, MailProp } from "../config";
 
 export default function Form() {
