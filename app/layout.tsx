@@ -25,11 +25,11 @@ export const metadata: Metadata = {
     title: "Guardian Global Asset Recovery",
     description:
       "Experts in recovering stolen digital assets and helping scam victims regain financial security.",
-    url: "https://guardianglobalasset.cc",
+    url: "https://guardianglobalgroup.cc",
     siteName: "Guardian Global Asset Recovery",
     images: [
       {
-        url: "https://guardianglobalasset.cc/banner.png",
+        url: "https://guardianglobalgroup.cc/banner.png",
         width: 1200,
         height: 630,
         alt: "Guardian Global Asset Recovery",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     title: "Guardian Global Asset Recovery",
     description:
       "Recover stolen digital assets and fight back against scams with Guardian Global Asset Recovery.",
-    images: ["https://guardianglobalasset.cc/banner.png"],
+    images: ["https://guardianglobalgroup.cc/banner.png"],
   },
   icons: {
     icon: "/favicon.ico",
