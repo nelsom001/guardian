@@ -1,0 +1,89 @@
+@use "../../utilities.module" as *;
+.main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 100px;
+  padding: 100px 0;
+  div {
+    display: flex;
+  }
+
+  .diff {
+    flex-direction: column;
+    gap: 50px;
+    padding: 5vh 10%;
+    width: 100%;
+    align-items: center;
+    div {
+      flex-direction: column;
+    }
+    .top {
+      gap: 20px;
+      width: 70%;
+      text-align: center;
+      align-items: center;
+      h1 {
+        font-size: 3rem;
+        font-weight: 800;
+        color: $p;
+      }
+    }
+    .staff {
+      width: 100%;
+      gap: 40px;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: stretch;
+      .item {
+        flex: 1;
+        min-width: 20%;
+        justify-content: center;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        padding: 24px;
+        background-color: $w;
+        gap: 10px;
+        text-align: center;
+        .image {
+          position: relative;
+          height: 80px;
+          width: 80px;
+          border-radius: 50%;
+          overflow: hidden;
+          img {
+            object-fit: cover;
+          }
+        }
+        .name {
+          font-size: 1.3rem;
+          font-weight: 500;
+        }
+        .position {
+          color: $r;
+        }
+        .desc {
+          font-size: 0.9rem;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .main {
+    .diff {
+      .top {
+        width: 100%;
+
+        h1 {
+          font-size: 2rem;
+        }
+      }
+      .staff {
+        flex-direction: column;
+      }
+    }
+  }
+}

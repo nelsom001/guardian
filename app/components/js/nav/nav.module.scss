@@ -1,0 +1,119 @@
+@use "../../../utilities.module" as *;
+
+.nav {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: $w;
+  div {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+  }
+  .top {
+    width: 100%;
+
+    font-size: 0.8rem;
+    font-style: italic;
+    flex-direction: column;
+    .left {
+      width: 100%;
+      flex-direction: column;
+      gap: 10px;
+      .logo {
+        position: relative;
+        height: 60px;
+        width: 300px;
+
+        img {
+          object-fit: contain;
+        }
+      }
+    }
+    .menu {
+      display: none;
+    }
+  }
+  .bottom {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 5%;
+    background-color: $p;
+    gap: 200px;
+    .center {
+      gap: 50px;
+
+      .link {
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        font-size: 1.2rem;
+        transition: 0.75s;
+        color: $w;
+        &:hover {
+          color: $s;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .nav {
+    position: relative;
+    .top {
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 12px;
+      border-bottom: 2px solid cwo($p, 0.2);
+      background-color: $w;
+      z-index: 5;
+      .left {
+        width: 60%;
+
+        .logo {
+          height: 50px;
+          width: 100%;
+        }
+      }
+      .menu {
+        display: flex;
+        font-size: 3rem;
+        color: $p;
+      }
+    }
+    .bottom {
+      position: absolute;
+      top: 100%;
+      right: 0;
+      transition: 0.75s;
+      flex-direction: column;
+      padding: 10% 5%;
+      gap: 50px;
+      z-index: 3;
+      .center {
+        gap: 20px;
+        flex-direction: column;
+        .link {
+          justify-content: center;
+          display: flex;
+          align-items: center;
+          font-size: 1.2rem;
+          transition: 0.75s;
+
+          &:hover {
+            color: $s;
+          }
+        }
+        .active {
+          background-color: $s;
+        }
+      }
+    }
+    .hide {
+      top: -100vh;
+    }
+  }
+}

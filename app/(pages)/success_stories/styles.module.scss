@@ -1,0 +1,145 @@
+@use "../../utilities.module" as *;
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  width: 100%;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    padding: 10%;
+    gap: 100px;
+    align-items: center;
+    div {
+      display: flex;
+      flex-direction: column;
+    }
+    .top {
+      gap: 20px;
+      width: 70%;
+      text-align: center;
+      align-items: center;
+      h1 {
+        font-size: 3rem;
+        font-weight: 800;
+        color: $p;
+      }
+    }
+    .grid {
+      width: 100%;
+      flex-direction: row;
+      gap: 40px;
+      flex-wrap: wrap;
+      .item {
+        align-items: flex-start;
+        gap: 20px;
+        min-width: 45%;
+        max-width: 50%;
+        flex: 1;
+        background-color: $w;
+        padding: 24px;
+        border-radius: 12px;
+        box-shadow: 0 0 8px cwo($p, 0.1);
+        .row {
+          flex-direction: row;
+          justify-content: space-between;
+          gap: 10px;
+          align-items: center;
+          width: 100%;
+          .image {
+            height: 80px;
+            width: 80px;
+            position: relative;
+            border-radius: 50%;
+            overflow: hidden;
+            img {
+              object-fit: cover;
+            }
+          }
+          .colon {
+            font-size: 5rem;
+            color: $r;
+          }
+          .col {
+            flex: 2;
+            gap: 5px;
+            .name {
+              font-size: 1.5rem;
+              font-weight: 500;
+              color: $p;
+            }
+            .loc {
+              display: flex;
+              align-items: center;
+              grid-area: 20px;
+            }
+            .rating {
+              flex-direction: row;
+              color: $r;
+            }
+          }
+          .amount {
+            font-weight: 500;
+            color: $r;
+            font-size: 1.2rem;
+          }
+          .date {
+            flex-direction: row;
+            gap: 5px;
+            align-items: center;
+          }
+        }
+        .scamType {
+          padding: 12px 24px;
+          border-radius: 12px;
+          background-color: $bg;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .main {
+    .container {
+      padding: 5vh 10%;
+
+      .top {
+        width: 100%;
+
+        h1 {
+          font-size: 2rem;
+        }
+      }
+      .grid {
+        flex-direction: column;
+        .item {
+          max-width: 100%;
+          width: 100%;
+          flex: unset;
+
+          .row {
+            .image {
+              height: 60px;
+              width: 60px;
+            }
+            .colon {
+              display: none;
+            }
+            .col {
+              flex: 2;
+              gap: 5px;
+              .name {
+                font-size: 1.2rem;
+              }
+            }
+            .amount {
+              font-size: 1rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}

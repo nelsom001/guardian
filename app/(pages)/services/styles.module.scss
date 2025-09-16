@@ -1,0 +1,131 @@
+@use "../../utilities.module" as *;
+.main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 100px;
+  div {
+    display: flex;
+  }
+
+  .diff {
+    flex-direction: column;
+    gap: 50px;
+    padding: 5vh 10%;
+    width: 100%;
+    align-items: center;
+    div {
+      flex-direction: column;
+    }
+    .top {
+      gap: 20px;
+      width: 70%;
+      text-align: center;
+      align-items: center;
+      h1 {
+        font-size: 3rem;
+        font-weight: 800;
+        color: $p;
+      }
+    }
+    .steps {
+      width: 100%;
+      gap: 50px;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: stretch;
+      .step,
+      .item {
+        flex: 1;
+        min-width: 40%;
+        justify-content: center;
+        flex-direction: row;
+        border-radius: 12px;
+        padding: 24px;
+        background-color: $w;
+        gap: 20px;
+        .right,
+        .left {
+          flex-direction: column;
+        }
+        .left {
+          gap: 20px;
+
+          .row {
+            width: 100%;
+            justify-content: space-between;
+            gap: 10px;
+            .col {
+              gap: 10px;
+            }
+            .timeline {
+              gap: 10px;
+              align-items: center;
+              color: $r;
+              flex-direction: row;
+            }
+          }
+          ul {
+            display: flex;
+            flex-direction: column;
+            list-style: none;
+            gap: 15px;
+            font-size: 0.9rem;
+            li {
+              display: flex;
+              align-items: center;
+              gap: 15px;
+              > :first-child {
+                color: $p;
+              }
+            }
+          }
+          .examples {
+            flex-direction: row;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+            gap: 10px;
+            span {
+              padding: 12px;
+              border-radius: 12px;
+              background-color: $bg;
+            }
+          }
+        }
+        .right {
+          .icon {
+            font-size: 3rem;
+            color: $r;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .main {
+    .diff {
+      .top {
+        width: 100%;
+
+        h1 {
+          font-size: 2rem;
+        }
+      }
+      .steps {
+        flex-direction: column;
+
+        .step,
+        .item {
+          gap: 10px;
+          .right {
+            .icon {
+              font-size: 2rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+@use "../../../utilities.module" as *;
+.box {
+  display: flex;
+  flex-direction: column;
+  .footer {
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+    gap: 40px;
+    min-height: 50vh;
+    justify-content: space-between;
+
+    background: cwb($p, 60%);
+    padding: 5%;
+    color: $b;
+
+    div {
+      display: flex;
+    }
+    .left {
+      width: 45%;
+
+      position: relative;
+      flex-direction: column;
+      gap: 15px;
+      align-items: flex-start;
+      .image {
+        position: relative;
+        height: 70px;
+        aspect-ratio: 5/1;
+        overflow: hidden;
+        border-radius: 12px;
+
+        background-color: $w;
+        img {
+          object-fit: contain;
+        }
+      }
+      .stars {
+        font-size: 1.5rem;
+        gap: 5px;
+      }
+    }
+    .right {
+      width: 50%;
+      flex-direction: column;
+      gap: 40px;
+      a {
+        transition: 0.5s;
+        &:hover {
+          color: $t;
+        }
+      }
+      > div {
+        text-align: right;
+        justify-content: flex-end;
+        gap: 10px;
+        flex-wrap: wrap;
+        a {
+          margin-right: 20px;
+        }
+      }
+    }
+  }
+  .end {
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 5%;
+    gap: 20px;
+  }
+}
+
+//sm devices
+//sm devices
+//sm devices
+
+@media (max-width: 800px) {
+  .box {
+    .footer {
+      flex-direction: column;
+      padding: 15% 5%;
+      gap: 50px;
+      .left {
+        width: 100%;
+        border-bottom: 1px solid cwo($p, 0.1);
+        padding-bottom: 50px;
+      }
+      .right {
+        width: 100%;
+
+        > div {
+          justify-content: center;
+          a {
+            margin: 0;
+            flex: 1;
+            min-width: 40%;
+            text-align: center;
+
+            padding-bottom: 10px;
+            border-bottom: 1px solid cwo($p, 0.1);
+          }
+          span {
+            width: 100%;
+            text-align: center;
+          }
+        }
+      }
+    }
+    .end {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  }
+}

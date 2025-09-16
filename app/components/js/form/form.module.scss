@@ -1,0 +1,96 @@
+@use "../../../utilities.module" as *;
+.container {
+  display: flex;
+  width: 100%;
+  padding: 5% 20%;
+
+  div {
+    display: flex;
+  }
+  .box {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    background-color: $w;
+    border-radius: 12px;
+    border: 1px solid $p;
+    flex-direction: column;
+    overflow: hidden;
+    .title {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+      text-align: center;
+      width: 100%;
+      color: $w;
+      background-color: $p;
+      padding: 5% 10%;
+      h2 {
+        font-size: 3rem;
+      }
+    }
+    .error {
+      color: $r;
+      font-style: italic;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      padding: 5%;
+      width: 100%;
+      gap: 20px;
+      font-size: 1rem;
+      align-items: flex-start;
+      div {
+        flex-direction: column;
+        gap: 5px;
+        width: 100%;
+      }
+      .border {
+        border: 1px solid $r;
+        padding: 12px;
+        font-size: 0.9rem;
+        border-radius: 12px;
+        background-color: cwo($p, 0.05);
+      }
+      input,
+      textarea,
+      select {
+        display: flex;
+        height: 50px;
+        border: 1px solid $t;
+        color: $b;
+        font-family: inherit;
+        padding: 0 3px;
+        outline: none;
+        border-radius: 3px;
+        &:focus {
+          border: 2px solid $t;
+        }
+      }
+      textarea {
+        height: 200px;
+        padding: 3px;
+      }
+      button {
+        padding: 12px 24px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .container {
+    padding: 5vh 10%;
+
+    .box {
+      .title {
+        padding: 25px;
+        h2 {
+          font-size: 2rem;
+        }
+      }
+    }
+  }
+}

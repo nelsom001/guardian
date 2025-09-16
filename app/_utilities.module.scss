@@ -1,0 +1,22 @@
+@use "sass:color";
+@mixin keyframes($action) {
+  @keyframes #{$action} {
+    @content;
+  }
+}
+@function cwo($color, $opacity) {
+  $rgbaColor: rgba($color, $opacity);
+  @return $rgbaColor;
+}
+@function cwb($color, $brightness) {
+  $adjustedColor: color.adjust($color, $lightness: $brightness);
+  @return $adjustedColor;
+}
+
+$p: #1a4a7a;
+$bg: #f5f7fa;
+$t: #2c3e50;
+$b: #0b1015;
+$w: #ffffff;
+$s: #f0b429;
+$r: #d94f30;
